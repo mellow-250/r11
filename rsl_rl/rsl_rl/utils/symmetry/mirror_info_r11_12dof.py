@@ -1,0 +1,63 @@
+import numpy as np
+
+
+# 12-DOF 训练关节顺序（与 ONNX 元数据 robot.joint_names 一致，左右交错排列）
+joint_names = [
+    "left_hip_pitch_joint",
+    "right_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "right_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "right_hip_yaw_joint",
+    "left_knee_pitch_joint",
+    "right_knee_pitch_joint",
+    "left_ankle_pitch_joint",
+    "right_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_ankle_roll_joint",
+]
+num_dofs = len(joint_names)
+
+mirrored_names = [
+    "right_hip_pitch_joint",
+    "left_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "left_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "left_hip_yaw_joint",
+    "right_knee_pitch_joint",
+    "left_knee_pitch_joint",
+    "right_ankle_pitch_joint",
+    "left_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "left_ankle_roll_joint",
+]
+
+# 镜像时需要取反的关节 (与 r11_20dof 腿部规则一致)
+# hip_pitch/hip_roll/hip_yaw/knee_pitch/ankle_roll 取反
+# ankle_pitch 不取反 (左右 ankle_pitch 轴方向相同)
+mirror_negative_dofs = [
+    "left_hip_pitch_joint",
+    "right_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "right_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "right_hip_yaw_joint",
+    "left_knee_pitch_joint",
+    "right_knee_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_ankle_roll_joint",
+]
+
+mirror_origin_indices = np.arange(num_dofs).tolist()
+mirrored_indices = [joint_names.index(name) for name in mirrored_names]
+negative_dof_indices = [joint_names.index(name) for name in mirror_negative_dofs]
+negative_dof_indices.sort()
+negative_flag = [name in mirror_negative_dofs for name in joint_names]
+
+
+if __name__ == "__main__":
+    print("joint_names:", joint_names)
+    print("mirrored_indices:", mirrored_indices)
+    print("negative_dof_indices:", negative_dof_indices)
+    print("negative_flag:", negative_flag)

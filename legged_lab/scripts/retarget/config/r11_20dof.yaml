@@ -1,0 +1,86 @@
+gmr_dof_names:
+  # 左腿
+  - left_hip_pitch_joint
+  - left_hip_roll_joint
+  - left_hip_yaw_joint
+  - left_knee_pitch_joint
+  - left_ankle_pitch_joint
+  - left_ankle_roll_joint
+
+  # 右腿
+  - right_hip_pitch_joint
+  - right_hip_roll_joint
+  - right_hip_yaw_joint
+  - right_knee_pitch_joint
+  - right_ankle_pitch_joint
+  - right_ankle_roll_joint
+
+  # # 腰
+  # - torso_yaw_joint
+  # - torso_roll_joint
+  # - torso_pitch_joint
+
+  # 左臂
+  - left_shoulder_pitch_joint
+  - left_shoulder_roll_joint
+  - left_shoulder_yaw_joint
+  - left_elbow_pitch_joint
+  # - elbow_yaw_l_joint
+  # - wrist_pitch_l_joint
+  # - wrist_roll_l_joint
+
+  # 右臂
+  - right_shoulder_pitch_joint
+  - right_shoulder_roll_joint
+  - right_shoulder_yaw_joint
+  - right_elbow_pitch_joint
+  # - elbow_yaw_r_joint
+  # - wrist_pitch_r_joint
+  # - wrist_roll_r_joint
+
+
+lab_dof_names:
+  - left_hip_pitch_joint
+  - right_hip_pitch_joint
+  # - torso_yaw_joint
+  - left_hip_roll_joint
+  - right_hip_roll_joint
+  # - torso_roll_joint
+  - left_hip_yaw_joint
+  - right_hip_yaw_joint
+  # - torso_pitch_joint
+  - left_knee_pitch_joint
+  - right_knee_pitch_joint
+  - left_shoulder_pitch_joint
+  - right_shoulder_pitch_joint
+  - left_ankle_pitch_joint
+  - right_ankle_pitch_joint
+  - left_shoulder_roll_joint
+  - right_shoulder_roll_joint
+  - left_ankle_roll_joint
+  - right_ankle_roll_joint
+  - left_shoulder_yaw_joint
+  - right_shoulder_yaw_joint
+  - left_elbow_pitch_joint
+  - right_elbow_pitch_joint
+  # - elbow_yaw_l_joint
+  # - elbow_yaw_r_joint
+  # - wrist_pitch_l_joint
+  # - wrist_pitch_r_joint
+  # - wrist_roll_l_joint
+  # - wrist_roll_r_joint
+
+
+
+# Names of the key bodies that will be used in further processing
+# Must match the names in the lab robot model
+# Order matters and should align with that used in observation
+lab_key_body_names:
+  - left_ankle_roll_link
+  - right_ankle_roll_link
+  # - wrist_roll_l_link
+  # - wrist_roll_r_link
+  - left_elbow_pitch_link
+  - right_elbow_pitch_link
+  - left_shoulder_roll_link
+  - right_shoulder_roll_link

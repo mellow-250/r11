@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Training logs and outputs (Isaac Lab / rsl_rl)
+logs/
+**/logs/
+wandb/
+*.tfevents.*
+*.tfevents.*.0
+
+# Model checkpoints (large binary files, not source code)
+checkpoints/
+**/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.trt
+
+# Videos and media
+videos/
+**/videos/
+*.mp4
+*.avi
+*.mov
+
+# Eval / export outputs
+eval/
+**/eval/
+exports/
+**/exports/
+
+# Datasets / large data files
+datasets/
+**/datasets/
+*.npz
+*.pkl
+*.hdf5
+*.h5
+
+# Caches
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.tox/
+*.tmp
+
+# Tensorboard
+runs/
+**/runs/
+
+# OS files
+Thumbs.db
+nohup.out
+nohup.out.*

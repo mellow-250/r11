@@ -1,0 +1,88 @@
+gmr_dof_names:
+  # 左腿
+  - hip_pitch_l_joint
+  - hip_roll_l_joint
+  - hip_yaw_l_joint
+  - knee_pitch_l_joint
+  - ankle_pitch_l_joint
+  - ankle_roll_l_joint
+
+  # 右腿
+  - hip_pitch_r_joint
+  - hip_roll_r_joint
+  - hip_yaw_r_joint
+  - knee_pitch_r_joint
+  - ankle_pitch_r_joint
+  - ankle_roll_r_joint
+
+  # 腰
+  - waist_yaw_joint
+  - waist_roll_joint
+  - waist_pitch_joint
+
+  # 左臂
+  - shoulder_pitch_l_joint
+  - shoulder_roll_l_joint
+  - shoulder_yaw_l_joint
+  - elbow_pitch_l_joint
+  # - elbow_yaw_l_joint
+  # - wrist_pitch_l_joint
+  # - wrist_roll_l_joint
+
+  # 右臂
+  - shoulder_pitch_r_joint
+  - shoulder_roll_r_joint
+  - shoulder_yaw_r_joint
+  - elbow_pitch_r_joint
+  # - elbow_yaw_r_joint
+  # - wrist_pitch_r_joint
+  # - wrist_roll_r_joint
+
+
+
+lab_dof_names:
+  - hip_pitch_l_joint
+  - hip_pitch_r_joint
+  - waist_yaw_joint
+  - hip_roll_l_joint
+  - hip_roll_r_joint
+  - waist_roll_joint
+  - hip_yaw_l_joint
+  - hip_yaw_r_joint
+  - waist_pitch_joint
+  - knee_pitch_l_joint
+  - knee_pitch_r_joint
+  - shoulder_pitch_l_joint
+  - shoulder_pitch_r_joint
+  - ankle_pitch_l_joint
+  - ankle_pitch_r_joint
+  - shoulder_roll_l_joint
+  - shoulder_roll_r_joint
+  - ankle_roll_l_joint
+  - ankle_roll_r_joint
+  - shoulder_yaw_l_joint
+  - shoulder_yaw_r_joint
+  - elbow_pitch_l_joint
+  - elbow_pitch_r_joint
+  # - elbow_yaw_l_joint
+  # - elbow_yaw_r_joint
+  # - wrist_pitch_l_joint
+  # - wrist_pitch_r_joint
+  # - wrist_roll_l_joint
+  # - wrist_roll_r_joint
+
+
+
+# Names of the key bodies that will be used in further processing
+# Must match the names in the lab robot model
+# Order matters and should align with that used in observation
+lab_key_body_names:
+  - ankle_roll_l_link
+  - ankle_roll_r_link
+  # - wrist_roll_l_link
+  # - wrist_roll_r_link
+  - elbow_pitch_l_link
+  - elbow_pitch_r_link
+  - shoulder_roll_l_link
+  - shoulder_roll_r_link
+
