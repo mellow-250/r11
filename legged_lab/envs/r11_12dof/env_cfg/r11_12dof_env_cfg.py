@@ -47,7 +47,7 @@ class r11_12dofRewardCfg(RewardCfg):
         weight=-300.0,
         params={
             "sensor_cfg": SceneEntityCfg("contact_sensor", body_names=".*ankle_roll.*"),
-            "min_contact_time": 0.7,
+            "min_contact_time": 0.5,
         },
     )
     feet_too_near = RewTerm(
